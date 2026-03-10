@@ -1,0 +1,32 @@
+# requirements.txt
+# Instalar con: pip install -r requirements.txt
+#
+# Para cuantización int8/int4 se necesita GPU CUDA y bitsandbytes:
+#   pip install bitsandbytes  (solo Linux/CUDA)
+#
+# Para Mac con Apple Silicon (MPS):
+#   torch ya soporta MPS desde 2.0, solo asegúrate de tener macOS 12.3+
+
+# Core ML
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0
+sentencepiece>=0.1.99
+
+# Cuantización (requiere CUDA)
+# bitsandbytes>=0.43.0  # Descomentar si tienes GPU CUDA
+
+# Análisis y visualización
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# Métricas NLG (opcionales pero recomendadas)
+sacrebleu>=2.3.0
+rouge-score>=0.1.2
+
+# Utilidades
+tqdm>=4.66.0
